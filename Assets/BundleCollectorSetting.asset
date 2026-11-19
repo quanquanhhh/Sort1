@@ -51,13 +51,34 @@ MonoBehaviour:
         FilterRuleName: CollectAll
         AssetTags: 
         UserData: 
-    - GroupName: UI
+    - GroupName: Merge
       GroupDesc: 
       AssetTags: 
       ActiveRuleName: EnableGroup
       Collectors:
-      - CollectPath: Assets/AssetInApp/UI
-        CollectorGUID: 19aa2288e6c9497468d88a133f37f03b
+      - CollectPath: Assets/AssetInApp/Merge/Prefab
+        CollectorGUID: 9bb405bce1a3aed4a9948edbec9ef930
+        CollectorType: 0
+        AddressRuleName: AddressByFileName
+        PackRuleName: PackDirectory
+        FilterRuleName: CollectAll
+        AssetTags: 
+        UserData: 
+      - CollectPath: Assets/AssetInApp/Merge/Texture
+        CollectorGUID: d1dff8af20a6b6945babed903920727b
+        CollectorType: 0
+        AddressRuleName: AddressByFileName
+        PackRuleName: PackDirectory
+        FilterRuleName: CollectAll
+        AssetTags: 
+        UserData: 
+    - GroupName: Coomon
+      GroupDesc: 
+      AssetTags: 
+      ActiveRuleName: EnableGroup
+      Collectors:
+      - CollectPath: Assets/AssetInApp/Common/Prefabs
+        CollectorGUID: 4e321ab866941314eacfd1e15e0da600
         CollectorType: 0
         AddressRuleName: AddressByFileName
         PackRuleName: PackDirectory

@@ -25,7 +25,7 @@ namespace MythMerge
     }
  
     //Event处理链式调度器，根据EventHandler的优先级，调用handleAction
-    public class EventHandlerScheduler<T>:IEventHandlerScheduler where T : IEvent
+    public class EventHandlerScheduler<T> : IEventHandlerScheduler where T : IEvent
     {
         private List<Handler> eventHandlers;
 

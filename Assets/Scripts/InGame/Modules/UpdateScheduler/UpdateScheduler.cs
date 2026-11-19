@@ -110,7 +110,6 @@ namespace MythMerge
 
         private void OnApplicationQuit()
         {
-            GameApp.Instance.OnShutDown();
         }
 
         

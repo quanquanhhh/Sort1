@@ -128,7 +128,8 @@ namespace MythMerge
         protected override void OnUpdate(IFsm<MMLauncherFsm> procedureOwner, float elapseSeconds, float realElapseSeconds)
         {
             base.OnUpdate(procedureOwner, elapseSeconds, realElapseSeconds);
-            Log.Error($"^~^ OnUpdate:{this.GetType().FullName}:" +
+            
+            Log.Warning($"^~^ OnUpdate:{this.GetType().FullName}:" +
                       $"{AssemblyLoadComplete}/{AssemblyMetadataLoadComplete}"
                       +$"{LoadAssetCount}/{LoadMetadataAssetCount}" );
             
